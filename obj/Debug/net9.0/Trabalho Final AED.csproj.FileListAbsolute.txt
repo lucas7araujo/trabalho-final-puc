@@ -1,0 +1,14 @@
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\bin\Debug\net9.0\Trabalho Final AED.exe
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\bin\Debug\net9.0\Trabalho Final AED.deps.json
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\bin\Debug\net9.0\Trabalho Final AED.runtimeconfig.json
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\bin\Debug\net9.0\Trabalho Final AED.dll
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\bin\Debug\net9.0\Trabalho Final AED.pdb
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\obj\Debug\net9.0\Trabalho Final AED.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\obj\Debug\net9.0\Trabalho Final AED.AssemblyInfoInputs.cache
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\obj\Debug\net9.0\Trabalho Final AED.AssemblyInfo.cs
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\obj\Debug\net9.0\Trabalho Final AED.csproj.CoreCompileInputs.cache
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\obj\Debug\net9.0\Trabalho Final AED.dll
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\obj\Debug\net9.0\refint\Trabalho Final AED.dll
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\obj\Debug\net9.0\Trabalho Final AED.pdb
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\obj\Debug\net9.0\Trabalho Final AED.genruntimeconfig.cache
+C:\Users\mathe\OneDrive\Documents\2º Semestre\7. Trabalho AED\Trabalho Final AED\obj\Debug\net9.0\ref\Trabalho Final AED.dll
